@@ -16,7 +16,7 @@ def compute(games, start=START_HOLDER):
     games = sorted((g for g in games if g.get("gameType") == 2),
                    key=lambda g: (g["startTimeUTC"], g["id"]))
     holder, since = start, None
-    reigns, defenders, history = [], {}, []
+    reigns, defenders, history, challengers = [], {}, [], {}
     cur = {"team": holder, "start": None, "defenses": 0}
     nxt = None
     for g in games:
@@ -31,6 +31,10 @@ def compute(games, start=START_HOLDER):
         loser = a["abbrev"] if winner == h["abbrev"] else h["abbrev"]
         ptype = g.get("gameOutcome", {}).get("lastPeriodType") or \
                 g.get("periodDescriptor", {}).get("periodType", "REG")
+        opp = a["abbrev"] if h["abbrev"] == holder else h["abbrev"]
+        c = challengers.setdefault(opp, {"chances": 0, "takes": 0})
+        c["chances"] += 1
+        if winner == opp: c["takes"] += 1
         d = defenders.setdefault(holder, {"defenses": 0, "otLosses": 0, "regLosses": 0})
         if winner == holder:
             d["defenses"] += 1
@@ -52,6 +56,9 @@ def compute(games, start=START_HOLDER):
     def score(t): return t["defenses"] + 0.5 * t["otLosses"]
     strongest = sorted(({"team": k, **v, "score": score(v)} for k, v in defenders.items()),
                        key=lambda t: (-t["score"], t["regLosses"]))
+    strongest_ch = sorted(({"team": k, **v, "rate": round(v["takes"] / v["chances"], 3)}
+                           for k, v in challengers.items()),
+                          key=lambda t: (-t["rate"], -t["takes"], t["team"]))
     return {
         "updated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
         "holder": holder,
@@ -60,7 +67,7 @@ def compute(games, start=START_HOLDER):
             "date": nxt["gameDate"], "startUTC": nxt["startTimeUTC"],
             "home": nxt["homeTeam"]["abbrev"], "away": nxt["awayTeam"]["abbrev"],
             "url": gamecenter_url(nxt)},
-        "history": history, "longest": longest, "strongestDefenders": strongest,
+        "history": history, "longest": longest, "strongestDefenders": strongest, "strongestChallengers": strongest_ch,
     }
 
 if __name__ == "__main__":

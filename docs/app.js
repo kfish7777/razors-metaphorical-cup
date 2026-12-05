@@ -17,6 +17,8 @@ fetch("cup.json", { cache: "no-store" }).then(r => r.json()).then(d => {
     `<li>${logo(r.team, "logo sm")} ${nm(r.team)}: ${r.defenses} defense${r.defenses === 1 ? "" : "s"}${r.end ? "" : " (current)"}</li>`).join("");
   $("defenders").innerHTML = d.strongestDefenders.slice(0, 5).map(t =>
     `<li>${logo(t.team, "logo sm")} ${nm(t.team)}: ${t.score} pts <span class="muted">(${t.defenses} W, ${t.otLosses} OT/SO L)</span></li>`).join("");
+  $("challengers").innerHTML = (d.strongestChallengers || []).slice(0, 5).map(t =>
+    `<li>${logo(t.team, "logo sm")} ${nm(t.team)}: ${Math.round(t.rate * 100)}% <span class="muted">(${t.takes} of ${t.chances})</span></li>`).join("");
   $("history").innerHTML = d.history.slice().reverse().map(h =>
     `<li>${fmtDate(h.date)}: ${logo(h.to, "logo sm")} <b>${nm(h.to)}</b> took it from ${nm(h.from)} (<a href="${h.url}" target="_blank" rel="noopener">${h.score}${h.period === "REG" ? "" : " " + h.period}</a>)</li>`).join("")
     || "<li>Still with the 2026 champion.</li>";

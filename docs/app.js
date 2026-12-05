@@ -7,6 +7,10 @@ const $ = id => document.getElementById(id);
 
 fetch("cup.json", { cache: "no-store" }).then(r => r.json()).then(d => {
   $("holder").innerHTML = `${logo(d.holder)}<span>${nm(d.holder)}</span>`;
+  const last = d.history[d.history.length - 1];
+  $("took").innerHTML = last
+    ? `Took the Cup on ${new Date(last.date + "T12:00:00").toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" })} from the ${nm(last.from)}, <a href="${last.url}" target="_blank" rel="noopener">${last.score}${last.period === "REG" ? "" : " " + last.period}</a>.`
+    : "Started the season with the Cup as the 2026 Stanley Cup champion.";
   $("reign").textContent = `Successful defenses this reign: ${d.reignDefenses}`;
   const n = d.nextChallenge;
   $("next").innerHTML = n ? `<div class="matchup"><span class="team">${logo(n.away)}<small>${nm(n.away)}</small></span> @ <span class="team">${logo(n.home)}<small>${nm(n.home)}</small></span></div>

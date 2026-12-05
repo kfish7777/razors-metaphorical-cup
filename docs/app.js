@@ -1,5 +1,7 @@
 const NAMES={ANA:"Anaheim Ducks",BOS:"Boston Bruins",BUF:"Buffalo Sabres",CGY:"Calgary Flames",CAR:"Carolina Hurricanes",CHI:"Chicago Blackhawks",COL:"Colorado Avalanche",CBJ:"Columbus Blue Jackets",DAL:"Dallas Stars",DET:"Detroit Red Wings",EDM:"Edmonton Oilers",FLA:"Florida Panthers",LAK:"Los Angeles Kings",MIN:"Minnesota Wild",MTL:"Montréal Canadiens",NSH:"Nashville Predators",NJD:"New Jersey Devils",NYI:"New York Islanders",NYR:"New York Rangers",OTT:"Ottawa Senators",PHI:"Philadelphia Flyers",PIT:"Pittsburgh Penguins",SJS:"San Jose Sharks",SEA:"Seattle Kraken",STL:"St. Louis Blues",TBL:"Tampa Bay Lightning",TOR:"Toronto Maple Leafs",UTA:"Utah Mammoth",VAN:"Vancouver Canucks",VGK:"Vegas Golden Knights",WSH:"Washington Capitals",WPG:"Winnipeg Jets"};
 const nm=t=>NAMES[t]||t;
+const TWO_WORD={CBJ:2,DET:2,TOR:2,VGK:2};
+const nm2=t=>{const w=nm(t).split(" "),k=TWO_WORD[t]||1;return `${w.slice(0,-k).join(" ")}<br>${w.slice(-k).join(" ")}`;};
 const LINKS = { podcast: "https://www.nhl.com/stars/multimedia/podcast/", x: "https://x.com/Razor5Hole" };
 const logo = (t, cls = "logo") => `<img class="${cls}" src="https://assets.nhle.com/logos/nhl/svg/${t}_light.svg" alt="${nm(t)} logo" loading="lazy">`;
 const fmtDate = d => new Date(d + "T12:00:00").toLocaleDateString(undefined, { month: "short", day: "numeric" });
@@ -13,7 +15,7 @@ fetch("cup.json", { cache: "no-store" }).then(r => r.json()).then(d => {
     : "Started the season with the Cup as the 2026 Stanley Cup champion.";
   $("reign").textContent = `Successful defenses this reign: ${d.reignDefenses}`;
   const n = d.nextChallenge;
-  $("next").innerHTML = n ? `<div class="matchup"><span class="team">${logo(n.away)}<small>${nm(n.away)}</small></span> @ <span class="team">${logo(n.home)}<small>${nm(n.home)}</small></span></div>
+  $("next").innerHTML = n ? `<div class="matchup"><span class="team">${logo(n.away)}<small>${nm2(n.away)}</small></span> @ <span class="team">${logo(n.home)}<small>${nm2(n.home)}</small></span></div>
     <p class="muted" style="text-align:center">${new Date(n.startUTC).toLocaleString(undefined,{weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})}</p>
     <a class="btn" href="${n.url}" target="_blank" rel="noopener">Open NHL Gamecenter</a>`
     : `<p class="muted">No games left. The holder is the Metaphorical Cup Champion!</p>`;

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Razor's Metaphorical Cup</title>
 <meta name="description" content="Tracking who holds Razor's Metaphorical Cup through the NHL regular season. A satirical fan site.">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <header class="hero">
@@ -18,6 +18,7 @@
     <h2>Current holder</h2>
     <div id="holder" class="holder-row"></div>
     <p id="reign" class="muted"></p>
+    <p id="changes-top" class="muted"></p>
   </section>
   <section class="card">
     <h2>Next challenge <button class="tip" data-tip="The next scheduled regular-season game for the current holder. If the opponent wins, the Cup changes hands.">?</button></h2>
@@ -34,6 +35,7 @@
   </section>
   <section class="card">
     <h2>Where the Cup has been</h2>
+    <p id="changes" class="muted changes"></p>
     <ol id="history" class="timeline"></ol>
   </section>
 </main>
@@ -43,6 +45,6 @@
   <p class="fine">A satirical, non-profit fan site. Not affiliated with, endorsed by or sponsored by the NHL, its teams or Daryl Reaugh. Team logos are trademarks of their owners. Schedule data from public NHL sources. <span id="updated"></span></p>
 </footer>
 <div id="tipbox" role="tooltip" hidden></div>
-<script src="app.js?v=2"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

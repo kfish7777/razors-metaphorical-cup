@@ -20,6 +20,8 @@ fetch("cup.json", { cache: "no-store" }).then(r => r.json()).then(d => {
   $("history").innerHTML = d.history.slice().reverse().map(h =>
     `<li>${fmtDate(h.date)}: ${logo(h.to, "logo sm")} <b>${nm(h.to)}</b> took it from ${nm(h.from)} (<a href="${h.url}" target="_blank" rel="noopener">${h.score}${h.period === "REG" ? "" : " " + h.period}</a>)</li>`).join("")
     || "<li>Still with the 2026 champion.</li>";
+  const c = d.history.length, ct = `The Cup has changed hands ${c} time${c === 1 ? "" : "s"} this season.`;
+  $("changes").textContent = ct; $("changes-top").textContent = ct;
   $("updated").textContent = `Updated ${new Date(d.updated).toLocaleString()}.`;
 });
 $("podcast").href = LINKS.podcast; $("social-x").href = LINKS.x;

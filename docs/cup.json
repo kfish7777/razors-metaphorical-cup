@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-05T17:46+00:00",
-  "holder": "NSH",
+  "updated": "2026-12-05T21:47+00:00",
+  "holder": "CBJ",
   "reignDefenses": 0,
   "nextChallenge": {
-    "date": "2026-12-05",
-    "startUTC": "2026-12-05T19:00:00Z",
-    "home": "NSH",
+    "date": "2026-12-07",
+    "startUTC": "2026-12-08T00:00:00Z",
+    "home": "TBL",
     "away": "CBJ",
-    "url": "https://www.nhl.com/gamecenter/cbj-vs-nsh/2026/12/05/2026020466"
+    "url": "https://www.nhl.com/gamecenter/cbj-vs-tbl/2026/12/07/2026020483"
   },
   "history": [
     {
@@ -153,6 +153,14 @@
       "score": "CHI 0 - 6 NSH",
       "period": "REG",
       "url": "https://www.nhl.com/gamecenter/chi-vs-nsh/2026/12/03/2026020454"
+    },
+    {
+      "date": "2026-12-05",
+      "from": "NSH",
+      "to": "CBJ",
+      "score": "CBJ 2 - 1 NSH",
+      "period": "REG",
+      "url": "https://www.nhl.com/gamecenter/cbj-vs-nsh/2026/12/05/2026020466"
     }
   ],
   "longest": [
@@ -323,13 +331,6 @@
       "score": 0.0
     },
     {
-      "team": "NSH",
-      "defenses": 0,
-      "otLosses": 0,
-      "regLosses": 1,
-      "score": 0.0
-    },
-    {
       "team": "CGY",
       "defenses": 0,
       "otLosses": 0,
@@ -342,9 +343,22 @@
       "otLosses": 0,
       "regLosses": 1,
       "score": 0.0
+    },
+    {
+      "team": "NSH",
+      "defenses": 0,
+      "otLosses": 0,
+      "regLosses": 2,
+      "score": 0.0
     }
   ],
   "strongestChallengers": [
+    {
+      "team": "CBJ",
+      "chances": 2,
+      "takes": 2,
+      "rate": 1.0
+    },
     {
       "team": "NSH",
       "chances": 2,
@@ -355,12 +369,6 @@
       "team": "SJS",
       "chances": 2,
       "takes": 2,
-      "rate": 1.0
-    },
-    {
-      "team": "CBJ",
-      "chances": 1,
-      "takes": 1,
       "rate": 1.0
     },
     {

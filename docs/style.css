@@ -27,3 +27,5 @@ footer{max-width:640px;margin:1rem auto 2rem;padding:0 1rem;font-size:.9rem;colo
 .hero{background:#000}
 .timeline{list-style:none;padding-left:0}
 .changes{margin:0 0 .5rem}
+.hero{padding-top:0}
+.trophy.photo{border-radius:0 0 14px 14px;box-shadow:none}

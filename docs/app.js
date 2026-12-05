@@ -19,6 +19,13 @@ fetch("cup.json", { cache: "no-store" }).then(r => r.json()).then(d => {
     `<li>${logo(t.team, "logo sm")} ${nm(t.team)}: ${t.score} pts <span class="muted">(${t.defenses} W, ${t.otLosses} OT/SO L)</span></li>`).join("");
   $("challengers").innerHTML = (d.strongestChallengers || []).slice(0, 5).map(t =>
     `<li>${logo(t.team, "logo sm")} ${nm(t.team)}: ${Math.round(t.rate * 100)}% <span class="muted">(${t.takes} of ${t.chances})</span></li>`).join("");
+  const reigns = {}; reigns[d.history.length ? d.history[0].from : d.holder] = 1;
+  d.history.forEach(h => reigns[h.to] = (reigns[h.to] || 0) + 1);
+  const all = Object.keys(NAMES).sort((a, b) => nm(a).localeCompare(nm(b)));
+  const held = all.filter(t => reigns[t]), waiting = all.filter(t => !reigns[t]);
+  $("held-count").textContent = `(${held.length})`; $("waiting-count").textContent = `(${waiting.length})`;
+  $("held").innerHTML = held.map(t => `<li>${logo(t, "logo sm")}<span>${nm(t)}</span>${reigns[t] > 1 ? `<b class="x">×${reigns[t]}</b>` : ""}</li>`).join("");
+  $("waiting").innerHTML = waiting.map(t => `<li>${logo(t, "logo sm")}<span>${nm(t)}</span></li>`).join("");
   $("history").innerHTML = d.history.slice().reverse().map(h =>
     `<li>${fmtDate(h.date)}: ${logo(h.to, "logo sm")} <b>${nm(h.to)}</b> took it from ${nm(h.from)} (<a href="${h.url}" target="_blank" rel="noopener">${h.score}${h.period === "REG" ? "" : " " + h.period}</a>)</li>`).join("")
     || "<li>Still with the 2026 champion.</li>";

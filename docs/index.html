@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Razor's Metaphorical Cup</title>
 <meta name="description" content="Tracking who holds Razor's Metaphorical Cup through the NHL regular season. A satirical fan site.">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 <header class="hero">
@@ -42,6 +42,12 @@
     <p id="changes" class="muted changes"></p>
     <ol id="history" class="timeline"></ol>
   </section>
+  <section class="card">
+    <h2>Has held the Cup <span id="held-count" class="count"></span> <button class="tip" data-tip="Every team that has held the Cup at least once this season, including the 2026 champion who started with it. The number is how many separate times each team has had it.">?</button></h2>
+    <ul id="held" class="grid"></ul>
+    <h2 class="sub">Still waiting <span id="waiting-count" class="count"></span></h2>
+    <ul id="waiting" class="grid waiting"></ul>
+  </section>
 </main>
 <footer>
   <p>Inspired by Daryl "Razor" Reaugh on <a href="#" id="podcast" target="_blank" rel="noopener">The Podman Rush</a>.
@@ -49,6 +55,6 @@
   <p class="fine">A satirical, non-profit fan site. Not affiliated with, endorsed by or sponsored by the NHL, its teams or Daryl Reaugh. Team logos are trademarks of their owners. Schedule data from public NHL sources. <span id="updated"></span></p>
 </footer>
 <div id="tipbox" role="tooltip" hidden></div>
-<script src="app.js?v=6"></script>
+<script src="app.js?v=7"></script>
 </body>
 </html>

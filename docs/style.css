@@ -19,3 +19,5 @@ h2{font-size:1.05rem;margin:0 0 .6rem;display:flex;align-items:center;gap:.4rem}
 .hero .tip{background:rgba(255,255,255,.25);color:#fff}
 #tipbox{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);width:min(92vw,420px);background:var(--navy);color:#fff;padding:.8rem 1rem;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,.3);font-size:.95rem;z-index:10}
 footer{max-width:640px;margin:1rem auto 2rem;padding:0 1rem;font-size:.9rem;color:var(--muted)}footer a{color:var(--navy)}.fine{font-size:.78rem}
+.team{display:flex;flex-direction:column;align-items:center;text-align:center;font-weight:600}.team small{font-size:.8rem;max-width:9rem}
+.trophy{width:220px}

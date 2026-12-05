@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T16:41+00:00",
+  "updated": "2026-12-05T17:46+00:00",
   "holder": "NSH",
   "reignDefenses": 0,
   "nextChallenge": {
@@ -342,6 +342,134 @@
       "otLosses": 0,
       "regLosses": 1,
       "score": 0.0
+    }
+  ],
+  "strongestChallengers": [
+    {
+      "team": "NSH",
+      "chances": 2,
+      "takes": 2,
+      "rate": 1.0
+    },
+    {
+      "team": "SJS",
+      "chances": 2,
+      "takes": 2,
+      "rate": 1.0
+    },
+    {
+      "team": "CBJ",
+      "chances": 1,
+      "takes": 1,
+      "rate": 1.0
+    },
+    {
+      "team": "COL",
+      "chances": 1,
+      "takes": 1,
+      "rate": 1.0
+    },
+    {
+      "team": "FLA",
+      "chances": 1,
+      "takes": 1,
+      "rate": 1.0
+    },
+    {
+      "team": "NJD",
+      "chances": 1,
+      "takes": 1,
+      "rate": 1.0
+    },
+    {
+      "team": "PIT",
+      "chances": 1,
+      "takes": 1,
+      "rate": 1.0
+    },
+    {
+      "team": "VAN",
+      "chances": 1,
+      "takes": 1,
+      "rate": 1.0
+    },
+    {
+      "team": "VGK",
+      "chances": 1,
+      "takes": 1,
+      "rate": 1.0
+    },
+    {
+      "team": "CHI",
+      "chances": 3,
+      "takes": 2,
+      "rate": 0.667
+    },
+    {
+      "team": "DAL",
+      "chances": 3,
+      "takes": 2,
+      "rate": 0.667
+    },
+    {
+      "team": "BUF",
+      "chances": 2,
+      "takes": 1,
+      "rate": 0.5
+    },
+    {
+      "team": "CGY",
+      "chances": 2,
+      "takes": 1,
+      "rate": 0.5
+    },
+    {
+      "team": "MIN",
+      "chances": 2,
+      "takes": 1,
+      "rate": 0.5
+    },
+    {
+      "team": "BOS",
+      "chances": 1,
+      "takes": 0,
+      "rate": 0.0
+    },
+    {
+      "team": "LAK",
+      "chances": 1,
+      "takes": 0,
+      "rate": 0.0
+    },
+    {
+      "team": "NYI",
+      "chances": 1,
+      "takes": 0,
+      "rate": 0.0
+    },
+    {
+      "team": "NYR",
+      "chances": 1,
+      "takes": 0,
+      "rate": 0.0
+    },
+    {
+      "team": "SEA",
+      "chances": 1,
+      "takes": 0,
+      "rate": 0.0
+    },
+    {
+      "team": "UTA",
+      "chances": 1,
+      "takes": 0,
+      "rate": 0.0
+    },
+    {
+      "team": "WPG",
+      "chances": 3,
+      "takes": 0,
+      "rate": 0.0
     }
   ]
 }

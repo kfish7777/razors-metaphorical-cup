@@ -1,0 +1,21 @@
+:root{--ice:#f4f8fb;--navy:#0b1f3a;--red:#c8102e;--silver:#b9c3cc;--muted:#5b6b7c}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--ice);color:var(--navy);line-height:1.4}
+.hero{background:linear-gradient(160deg,var(--navy),#1d3f6e);color:#fff;text-align:center;padding:1.5rem 1rem 2rem}
+.trophy{width:180px;max-width:50vw;height:auto}
+h1{margin:.5rem 0 .25rem;font-size:1.8rem}.tag{margin:0;opacity:.9}
+main{max-width:640px;margin:-1rem auto 0;padding:0 .75rem}
+.card{background:#fff;border-radius:14px;padding:1rem;margin:.75rem 0;box-shadow:0 2px 8px rgba(11,31,58,.08)}
+h2{font-size:1.05rem;margin:0 0 .6rem;display:flex;align-items:center;gap:.4rem}
+.holder-row{display:flex;align-items:center;gap:1rem;font-size:1.5rem;font-weight:700}
+.logo{width:56px;height:56px}.logo.sm{width:28px;height:28px;vertical-align:middle}
+.muted{color:var(--muted);margin:.4rem 0 0}
+.matchup{display:flex;align-items:center;justify-content:space-around;font-weight:700}
+.btn,.donate{display:block;text-align:center;text-decoration:none;font-weight:700;border-radius:10px;padding:.8rem}
+.btn{background:var(--navy);color:#fff;margin-top:.75rem}
+.donate{background:var(--red);color:#fff;font-size:1.1rem;margin:1rem 0;box-shadow:0 3px 10px rgba(200,16,46,.3)}
+.list,.timeline{margin:0;padding-left:1.4rem}.list li,.timeline li{padding:.35rem 0;border-bottom:1px solid #eef2f5}
+.timeline a{color:var(--navy)}
+.tip{border:0;background:var(--silver);color:var(--navy);width:1.3rem;height:1.3rem;border-radius:50%;font-weight:700;font-size:.8rem;cursor:pointer;padding:0;flex:none}
+.hero .tip{background:rgba(255,255,255,.25);color:#fff}
+#tipbox{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);width:min(92vw,420px);background:var(--navy);color:#fff;padding:.8rem 1rem;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,.3);font-size:.95rem;z-index:10}
+footer{max-width:640px;margin:1rem auto 2rem;padding:0 1rem;font-size:.9rem;color:var(--muted)}footer a{color:var(--navy)}.fine{font-size:.78rem}

@@ -1,0 +1,69 @@
+{
+  "updated": "2026-12-05T16:22+00:00",
+  "holder": "DAL",
+  "reignDefenses": 0,
+  "nextChallenge": {
+    "date": "2026-10-13",
+    "startUTC": "2026-10-14T01:00:00Z",
+    "home": "VAN",
+    "away": "DAL",
+    "url": "https://www.nhl.com/gamecenter/dal-vs-van/2026/10/13/2026020030"
+  },
+  "history": [
+    {
+      "date": "2026-10-09",
+      "from": "CAR",
+      "to": "BOS",
+      "score": "CAR 2 - 3 BOS",
+      "period": "OT",
+      "url": "https://www.nhl.com/gamecenter/car-vs-bos/2026/10/09/2026020010"
+    },
+    {
+      "date": "2026-10-11",
+      "from": "BOS",
+      "to": "DAL",
+      "score": "DAL 5 - 1 BOS",
+      "period": "REG",
+      "url": "https://www.nhl.com/gamecenter/dal-vs-bos/2026/10/11/2026020020"
+    }
+  ],
+  "longest": [
+    {
+      "team": "CAR",
+      "start": null,
+      "defenses": 1,
+      "end": "2026-10-09",
+      "lostTo": "BOS",
+      "lostIn": "OT"
+    },
+    {
+      "team": "BOS",
+      "start": "2026-10-09",
+      "defenses": 0,
+      "end": "2026-10-11",
+      "lostTo": "DAL",
+      "lostIn": "REG"
+    },
+    {
+      "team": "DAL",
+      "start": "2026-10-11",
+      "defenses": 0
+    }
+  ],
+  "strongestDefenders": [
+    {
+      "team": "CAR",
+      "defenses": 1,
+      "otLosses": 1,
+      "regLosses": 0,
+      "score": 1.5
+    },
+    {
+      "team": "BOS",
+      "defenses": 0,
+      "otLosses": 0,
+      "regLosses": 1,
+      "score": 0.0
+    }
+  ]
+}

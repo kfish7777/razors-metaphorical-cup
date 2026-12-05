@@ -1,0 +1,30 @@
+const LINKS = { podcast: "https://www.nhl.com/stars/multimedia/podcast/", x: "https://x.com/Razor5Hole" };
+const logo = (t, cls = "logo") => `<img class="${cls}" src="https://assets.nhle.com/logos/nhl/svg/${t}_light.svg" alt="${t}" loading="lazy">`;
+const fmtDate = d => new Date(d + "T12:00:00").toLocaleDateString(undefined, { month: "short", day: "numeric" });
+const $ = id => document.getElementById(id);
+
+fetch("cup.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+  $("holder").innerHTML = `${logo(d.holder)}<span>${d.holder}</span>`;
+  $("reign").textContent = `Successful defenses this reign: ${d.reignDefenses}`;
+  const n = d.nextChallenge;
+  $("next").innerHTML = n ? `<div class="matchup">${logo(n.away)} @ ${logo(n.home)}</div>
+    <p class="muted" style="text-align:center">${new Date(n.startUTC).toLocaleString(undefined,{weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})}</p>
+    <a class="btn" href="${n.url}" target="_blank" rel="noopener">Open NHL Gamecenter</a>`
+    : `<p class="muted">No games left. The holder is the Metaphorical Cup Champion!</p>`;
+  $("longest").innerHTML = d.longest.slice(0, 5).map(r =>
+    `<li>${logo(r.team, "logo sm")} ${r.team}: ${r.defenses} defense${r.defenses === 1 ? "" : "s"}${r.end ? "" : " (current)"}</li>`).join("");
+  $("defenders").innerHTML = d.strongestDefenders.slice(0, 5).map(t =>
+    `<li>${logo(t.team, "logo sm")} ${t.team}: ${t.score} pts <span class="muted">(${t.defenses} W, ${t.otLosses} OT/SO L)</span></li>`).join("");
+  $("history").innerHTML = d.history.slice().reverse().map(h =>
+    `<li>${fmtDate(h.date)}: ${logo(h.to, "logo sm")} <b>${h.to}</b> took it from ${h.from} (<a href="${h.url}" target="_blank" rel="noopener">${h.score}${h.period === "REG" ? "" : " " + h.period}</a>)</li>`).join("")
+    || "<li>Still with the 2026 champion.</li>";
+  $("updated").textContent = `Updated ${new Date(d.updated).toLocaleString()}.`;
+});
+$("podcast").href = LINKS.podcast; $("social-x").href = LINKS.x;
+
+const box = $("tipbox");
+document.addEventListener("click", e => {
+  const t = e.target.closest(".tip");
+  if (t && box.hidden || t && box.textContent !== t.dataset.tip) { box.textContent = t.dataset.tip; box.hidden = false; }
+  else box.hidden = true;
+});

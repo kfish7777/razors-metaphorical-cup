@@ -1,0 +1,6 @@
+[
+ {"id":2026020001,"gameType":2,"gameDate":"2026-10-07","startTimeUTC":"2026-10-07T23:00:00Z","gameState":"OFF","homeTeam":{"abbrev":"CAR","score":4},"awayTeam":{"abbrev":"NJD","score":2},"gameOutcome":{"lastPeriodType":"REG"}},
+ {"id":2026020010,"gameType":2,"gameDate":"2026-10-09","startTimeUTC":"2026-10-09T23:00:00Z","gameState":"OFF","homeTeam":{"abbrev":"BOS","score":3},"awayTeam":{"abbrev":"CAR","score":2},"gameOutcome":{"lastPeriodType":"OT"}},
+ {"id":2026020020,"gameType":2,"gameDate":"2026-10-11","startTimeUTC":"2026-10-11T23:00:00Z","gameState":"OFF","homeTeam":{"abbrev":"BOS","score":1},"awayTeam":{"abbrev":"DAL","score":5},"gameOutcome":{"lastPeriodType":"REG"}},
+ {"id":2026020030,"gameType":2,"gameDate":"2026-10-13","startTimeUTC":"2026-10-14T01:00:00Z","gameState":"FUT","homeTeam":{"abbrev":"VAN","score":0},"awayTeam":{"abbrev":"DAL","score":0}}
+]

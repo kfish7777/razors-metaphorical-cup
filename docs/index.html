@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Razor's Metaphorical Cup</title>
+<meta name="description" content="Tracking who holds Razor's Metaphorical Cup through the NHL regular season. A satirical fan site.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <img class="trophy" src="art/razor-cup.svg" alt="Cartoon Razor holding the Metaphorical Cup">
+  <h1>Razor's Metaphorical Cup</h1>
+  <p class="tag">Beat the holder, take the Cup. <button class="tip" data-tip="The 2026 Stanley Cup champion starts the season holding the Cup. Any team that beats the holder in a regular-season game, in regulation, overtime or a shootout, takes it. Whoever holds it when the regular season ends is the Metaphorical Cup Champion.">?</button></p>
+</header>
+<main>
+  <section class="card holder">
+    <h2>Current holder</h2>
+    <div id="holder" class="holder-row"></div>
+    <p id="reign" class="muted"></p>
+  </section>
+  <section class="card">
+    <h2>Next challenge <button class="tip" data-tip="The next scheduled regular-season game for the current holder. If the opponent wins, the Cup changes hands.">?</button></h2>
+    <div id="next"></div>
+  </section>
+  <a class="donate" href="https://www.nhl.com/foundation/donate" target="_blank" rel="noopener">Enjoying the Cup? Support the NHL Foundation</a>
+  <section class="card">
+    <h2>Longest holds <button class="tip" data-tip="Ranked by how many games a team won in a row while holding the Cup before losing it.">?</button></h2>
+    <ol id="longest" class="list"></ol>
+  </section>
+  <section class="card">
+    <h2>Strongest defenders <button class="tip" data-tip="Each win while holding the Cup is 1 point. Losing it in overtime or a shootout earns half a point, because the holder nearly kept it. Losing in regulation earns nothing.">?</button></h2>
+    <ol id="defenders" class="list"></ol>
+  </section>
+  <section class="card">
+    <h2>Where the Cup has been</h2>
+    <ol id="history" class="timeline"></ol>
+  </section>
+</main>
+<footer>
+  <p>Inspired by Daryl "Razor" Reaugh on <a href="#" id="podcast" target="_blank" rel="noopener">The Podman Rush</a>.
+  Follow Razor: <a href="#" id="social-x" target="_blank" rel="noopener">X (@Razor5Hole)</a></p>
+  <p class="fine">A satirical, non-profit fan site. Not affiliated with, endorsed by or sponsored by the NHL, its teams or Daryl Reaugh. Team logos are trademarks of their owners. Schedule data from public NHL sources. <span id="updated"></span></p>
+</footer>
+<div id="tipbox" role="tooltip" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

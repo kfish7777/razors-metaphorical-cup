@@ -1,65 +1,343 @@
 {
-  "updated": "2026-12-05T16:22+00:00",
-  "holder": "DAL",
+  "updated": "2026-12-05T16:41+00:00",
+  "holder": "NSH",
   "reignDefenses": 0,
   "nextChallenge": {
-    "date": "2026-10-13",
-    "startUTC": "2026-10-14T01:00:00Z",
-    "home": "VAN",
-    "away": "DAL",
-    "url": "https://www.nhl.com/gamecenter/dal-vs-van/2026/10/13/2026020030"
+    "date": "2026-12-05",
+    "startUTC": "2026-12-05T19:00:00Z",
+    "home": "NSH",
+    "away": "CBJ",
+    "url": "https://www.nhl.com/gamecenter/cbj-vs-nsh/2026/12/05/2026020466"
   },
   "history": [
     {
-      "date": "2026-10-09",
+      "date": "2026-09-29",
       "from": "CAR",
-      "to": "BOS",
-      "score": "CAR 2 - 3 BOS",
+      "to": "FLA",
+      "score": "FLA 1 - 0 CAR",
       "period": "OT",
-      "url": "https://www.nhl.com/gamecenter/car-vs-bos/2026/10/09/2026020010"
+      "url": "https://www.nhl.com/gamecenter/fla-vs-car/2026/09/29/2026020001"
     },
     {
-      "date": "2026-10-11",
-      "from": "BOS",
+      "date": "2026-10-01",
+      "from": "FLA",
+      "to": "SJS",
+      "score": "FLA 3 - 4 SJS",
+      "period": "OT",
+      "url": "https://www.nhl.com/gamecenter/fla-vs-sjs/2026/10/01/2026020016"
+    },
+    {
+      "date": "2026-10-05",
+      "from": "SJS",
       "to": "DAL",
-      "score": "DAL 5 - 1 BOS",
+      "score": "SJS 0 - 5 DAL",
       "period": "REG",
-      "url": "https://www.nhl.com/gamecenter/dal-vs-bos/2026/10/11/2026020020"
+      "url": "https://www.nhl.com/gamecenter/sjs-vs-dal/2026/10/05/2026020043"
+    },
+    {
+      "date": "2026-10-10",
+      "from": "DAL",
+      "to": "PIT",
+      "score": "DAL 1 - 2 PIT",
+      "period": "SO",
+      "url": "https://www.nhl.com/gamecenter/dal-vs-pit/2026/10/10/2026020077"
+    },
+    {
+      "date": "2026-10-13",
+      "from": "PIT",
+      "to": "CHI",
+      "score": "PIT 3 - 5 CHI",
+      "period": "REG",
+      "url": "https://www.nhl.com/gamecenter/pit-vs-chi/2026/10/13/2026020098"
+    },
+    {
+      "date": "2026-10-17",
+      "from": "CHI",
+      "to": "DAL",
+      "score": "DAL 4 - 0 CHI",
+      "period": "REG",
+      "url": "https://www.nhl.com/gamecenter/dal-vs-chi/2026/10/17/2026020130"
+    },
+    {
+      "date": "2026-10-27",
+      "from": "DAL",
+      "to": "NJD",
+      "score": "NJD 5 - 1 DAL",
+      "period": "REG",
+      "url": "https://www.nhl.com/gamecenter/njd-vs-dal/2026/10/27/2026020193"
+    },
+    {
+      "date": "2026-10-28",
+      "from": "NJD",
+      "to": "COL",
+      "score": "NJD 2 - 5 COL",
+      "period": "REG",
+      "url": "https://www.nhl.com/gamecenter/njd-vs-col/2026/10/28/2026020201"
+    },
+    {
+      "date": "2026-11-03",
+      "from": "COL",
+      "to": "CBJ",
+      "score": "COL 2 - 7 CBJ",
+      "period": "REG",
+      "url": "https://www.nhl.com/gamecenter/col-vs-cbj/2026/11/03/2026020244"
+    },
+    {
+      "date": "2026-11-06",
+      "from": "CBJ",
+      "to": "BUF",
+      "score": "CBJ 2 - 5 BUF",
+      "period": "REG",
+      "url": "https://www.nhl.com/gamecenter/cbj-vs-buf/2026/11/06/2026020262"
+    },
+    {
+      "date": "2026-11-08",
+      "from": "BUF",
+      "to": "VGK",
+      "score": "VGK 4 - 1 BUF",
+      "period": "REG",
+      "url": "https://www.nhl.com/gamecenter/vgk-vs-buf/2026/11/08/2026020278"
+    },
+    {
+      "date": "2026-11-13",
+      "from": "VGK",
+      "to": "NSH",
+      "score": "NSH 3 - 2 VGK",
+      "period": "SO",
+      "url": "https://www.nhl.com/gamecenter/nsh-vs-vgk/2026/11/13/2026020311"
+    },
+    {
+      "date": "2026-11-15",
+      "from": "NSH",
+      "to": "SJS",
+      "score": "NSH 2 - 4 SJS",
+      "period": "REG",
+      "url": "https://www.nhl.com/gamecenter/nsh-vs-sjs/2026/11/15/2026020330"
+    },
+    {
+      "date": "2026-11-17",
+      "from": "SJS",
+      "to": "CGY",
+      "score": "CGY 5 - 2 SJS",
+      "period": "REG",
+      "url": "https://www.nhl.com/gamecenter/cgy-vs-sjs/2026/11/17/2026020343"
+    },
+    {
+      "date": "2026-11-19",
+      "from": "CGY",
+      "to": "MIN",
+      "score": "MIN 4 - 1 CGY",
+      "period": "REG",
+      "url": "https://www.nhl.com/gamecenter/min-vs-cgy/2026/11/19/2026020355"
+    },
+    {
+      "date": "2026-11-21",
+      "from": "MIN",
+      "to": "VAN",
+      "score": "MIN 3 - 4 VAN",
+      "period": "SO",
+      "url": "https://www.nhl.com/gamecenter/min-vs-van/2026/11/21/2026020371"
+    },
+    {
+      "date": "2026-11-22",
+      "from": "VAN",
+      "to": "CHI",
+      "score": "CHI 6 - 3 VAN",
+      "period": "REG",
+      "url": "https://www.nhl.com/gamecenter/chi-vs-van/2026/11/22/2026020377"
+    },
+    {
+      "date": "2026-12-03",
+      "from": "CHI",
+      "to": "NSH",
+      "score": "CHI 0 - 6 NSH",
+      "period": "REG",
+      "url": "https://www.nhl.com/gamecenter/chi-vs-nsh/2026/12/03/2026020454"
     }
   ],
   "longest": [
     {
-      "team": "CAR",
-      "start": null,
-      "defenses": 1,
-      "end": "2026-10-09",
-      "lostTo": "BOS",
-      "lostIn": "OT"
+      "team": "CHI",
+      "start": "2026-11-22",
+      "defenses": 4,
+      "end": "2026-12-03",
+      "lostTo": "NSH",
+      "lostIn": "REG"
     },
     {
-      "team": "BOS",
-      "start": "2026-10-09",
-      "defenses": 0,
-      "end": "2026-10-11",
+      "team": "DAL",
+      "start": "2026-10-17",
+      "defenses": 3,
+      "end": "2026-10-27",
+      "lostTo": "NJD",
+      "lostIn": "REG"
+    },
+    {
+      "team": "COL",
+      "start": "2026-10-28",
+      "defenses": 2,
+      "end": "2026-11-03",
+      "lostTo": "CBJ",
+      "lostIn": "REG"
+    },
+    {
+      "team": "SJS",
+      "start": "2026-10-01",
+      "defenses": 1,
+      "end": "2026-10-05",
       "lostTo": "DAL",
       "lostIn": "REG"
     },
     {
       "team": "DAL",
-      "start": "2026-10-11",
-      "defenses": 0
+      "start": "2026-10-05",
+      "defenses": 1,
+      "end": "2026-10-10",
+      "lostTo": "PIT",
+      "lostIn": "SO"
+    },
+    {
+      "team": "CHI",
+      "start": "2026-10-13",
+      "defenses": 1,
+      "end": "2026-10-17",
+      "lostTo": "DAL",
+      "lostIn": "REG"
+    },
+    {
+      "team": "CBJ",
+      "start": "2026-11-03",
+      "defenses": 1,
+      "end": "2026-11-06",
+      "lostTo": "BUF",
+      "lostIn": "REG"
+    },
+    {
+      "team": "VGK",
+      "start": "2026-11-08",
+      "defenses": 1,
+      "end": "2026-11-13",
+      "lostTo": "NSH",
+      "lostIn": "SO"
+    },
+    {
+      "team": "CAR",
+      "start": null,
+      "defenses": 0,
+      "end": "2026-09-29",
+      "lostTo": "FLA",
+      "lostIn": "OT"
+    },
+    {
+      "team": "FLA",
+      "start": "2026-09-29",
+      "defenses": 0,
+      "end": "2026-10-01",
+      "lostTo": "SJS",
+      "lostIn": "OT"
     }
   ],
   "strongestDefenders": [
     {
-      "team": "CAR",
+      "team": "CHI",
+      "defenses": 5,
+      "otLosses": 0,
+      "regLosses": 2,
+      "score": 5.0
+    },
+    {
+      "team": "DAL",
+      "defenses": 4,
+      "otLosses": 1,
+      "regLosses": 1,
+      "score": 4.5
+    },
+    {
+      "team": "COL",
+      "defenses": 2,
+      "otLosses": 0,
+      "regLosses": 1,
+      "score": 2.0
+    },
+    {
+      "team": "VGK",
       "defenses": 1,
       "otLosses": 1,
       "regLosses": 0,
       "score": 1.5
     },
     {
-      "team": "BOS",
+      "team": "CBJ",
+      "defenses": 1,
+      "otLosses": 0,
+      "regLosses": 1,
+      "score": 1.0
+    },
+    {
+      "team": "SJS",
+      "defenses": 1,
+      "otLosses": 0,
+      "regLosses": 2,
+      "score": 1.0
+    },
+    {
+      "team": "CAR",
+      "defenses": 0,
+      "otLosses": 1,
+      "regLosses": 0,
+      "score": 0.5
+    },
+    {
+      "team": "FLA",
+      "defenses": 0,
+      "otLosses": 1,
+      "regLosses": 0,
+      "score": 0.5
+    },
+    {
+      "team": "MIN",
+      "defenses": 0,
+      "otLosses": 1,
+      "regLosses": 0,
+      "score": 0.5
+    },
+    {
+      "team": "PIT",
+      "defenses": 0,
+      "otLosses": 0,
+      "regLosses": 1,
+      "score": 0.0
+    },
+    {
+      "team": "NJD",
+      "defenses": 0,
+      "otLosses": 0,
+      "regLosses": 1,
+      "score": 0.0
+    },
+    {
+      "team": "BUF",
+      "defenses": 0,
+      "otLosses": 0,
+      "regLosses": 1,
+      "score": 0.0
+    },
+    {
+      "team": "NSH",
+      "defenses": 0,
+      "otLosses": 0,
+      "regLosses": 1,
+      "score": 0.0
+    },
+    {
+      "team": "CGY",
+      "defenses": 0,
+      "otLosses": 0,
+      "regLosses": 1,
+      "score": 0.0
+    },
+    {
+      "team": "VAN",
       "defenses": 0,
       "otLosses": 0,
       "regLosses": 1,

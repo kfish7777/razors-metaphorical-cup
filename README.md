@@ -12,4 +12,4 @@ A satirical, non-profit fan site tracking a "Metaphorical Cup" through the NHL r
 - `.github/workflows/update.yml` runs both every 3 hours and commits the result.
 - `docs/` is the static site served by GitHub Pages.
 
-Not affiliated with or endorsed by the NHL, its teams or Daryl Reaugh. Support the [NHL Foundation](https://www.nhl.com/foundation/donate).
+Not affiliated with or endorsed by the NHL, its teams or Daryl Reaugh.

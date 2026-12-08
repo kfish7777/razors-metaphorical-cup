@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-07T13:46+00:00",
+  "updated": "2026-12-08T03:38+00:00",
   "holder": "CBJ",
-  "reignDefenses": 0,
+  "reignDefenses": 1,
   "nextChallenge": {
-    "date": "2026-12-07",
-    "startUTC": "2026-12-08T00:00:00Z",
-    "home": "TBL",
-    "away": "CBJ",
-    "url": "https://www.nhl.com/gamecenter/cbj-vs-tbl/2026/12/07/2026020483"
+    "date": "2026-12-10",
+    "startUTC": "2026-12-11T00:00:00Z",
+    "home": "CBJ",
+    "away": "MIN",
+    "url": "https://www.nhl.com/gamecenter/min-vs-cbj/2026/12/10/2026020505"
   },
   "history": [
     {
@@ -229,19 +229,16 @@
       "lostIn": "SO"
     },
     {
+      "team": "CBJ",
+      "start": "2026-12-05",
+      "defenses": 1
+    },
+    {
       "team": "CAR",
       "start": null,
       "defenses": 0,
       "end": "2026-09-29",
       "lostTo": "FLA",
-      "lostIn": "OT"
-    },
-    {
-      "team": "FLA",
-      "start": "2026-09-29",
-      "defenses": 0,
-      "end": "2026-10-01",
-      "lostTo": "SJS",
       "lostIn": "OT"
     }
   ],
@@ -268,18 +265,18 @@
       "score": 2.0
     },
     {
+      "team": "CBJ",
+      "defenses": 2,
+      "otLosses": 0,
+      "regLosses": 1,
+      "score": 2.0
+    },
+    {
       "team": "VGK",
       "defenses": 1,
       "otLosses": 1,
       "regLosses": 0,
       "score": 1.5
-    },
-    {
-      "team": "CBJ",
-      "defenses": 1,
-      "otLosses": 0,
-      "regLosses": 1,
-      "score": 1.0
     },
     {
       "team": "SJS",
@@ -463,6 +460,12 @@
     },
     {
       "team": "SEA",
+      "chances": 1,
+      "takes": 0,
+      "rate": 0.0
+    },
+    {
+      "team": "TBL",
       "chances": 1,
       "takes": 0,
       "rate": 0.0

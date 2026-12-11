@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-10T23:02+00:00",
+  "updated": "2026-12-11T12:07+00:00",
   "holder": "CBJ",
-  "reignDefenses": 1,
+  "reignDefenses": 2,
   "nextChallenge": {
-    "date": "2026-12-10",
-    "startUTC": "2026-12-11T00:00:00Z",
+    "date": "2026-12-12",
+    "startUTC": "2026-12-12T18:00:00Z",
     "home": "CBJ",
-    "away": "MIN",
-    "url": "https://www.nhl.com/gamecenter/min-vs-cbj/2026/12/10/2026020505"
+    "away": "MTL",
+    "url": "https://www.nhl.com/gamecenter/mtl-vs-cbj/2026/12/12/2026020515"
   },
   "history": [
     {
@@ -189,6 +189,11 @@
       "lostIn": "REG"
     },
     {
+      "team": "CBJ",
+      "start": "2026-12-05",
+      "defenses": 2
+    },
+    {
       "team": "SJS",
       "start": "2026-10-01",
       "defenses": 1,
@@ -229,11 +234,6 @@
       "lostIn": "SO"
     },
     {
-      "team": "CBJ",
-      "start": "2026-12-05",
-      "defenses": 1
-    },
-    {
       "team": "CAR",
       "start": null,
       "defenses": 0,
@@ -258,14 +258,14 @@
       "score": 4.5
     },
     {
-      "team": "COL",
-      "defenses": 2,
+      "team": "CBJ",
+      "defenses": 3,
       "otLosses": 0,
       "regLosses": 1,
-      "score": 2.0
+      "score": 3.0
     },
     {
-      "team": "CBJ",
+      "team": "COL",
       "defenses": 2,
       "otLosses": 0,
       "regLosses": 1,
@@ -430,9 +430,9 @@
     },
     {
       "team": "MIN",
-      "chances": 2,
+      "chances": 3,
       "takes": 1,
-      "rate": 0.5
+      "rate": 0.333
     },
     {
       "team": "BOS",

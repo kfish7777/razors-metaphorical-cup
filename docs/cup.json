@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-12T05:57+00:00",
-  "holder": "CBJ",
-  "reignDefenses": 2,
+  "updated": "2026-12-12T22:26+00:00",
+  "holder": "MTL",
+  "reignDefenses": 0,
   "nextChallenge": {
-    "date": "2026-12-12",
-    "startUTC": "2026-12-12T18:00:00Z",
-    "home": "CBJ",
-    "away": "MTL",
-    "url": "https://www.nhl.com/gamecenter/mtl-vs-cbj/2026/12/12/2026020515"
+    "date": "2026-12-14",
+    "startUTC": "2026-12-15T00:30:00Z",
+    "home": "MTL",
+    "away": "EDM",
+    "url": "https://www.nhl.com/gamecenter/edm-vs-mtl/2026/12/14/2026020533"
   },
   "history": [
     {
@@ -161,6 +161,14 @@
       "score": "CBJ 2 - 1 NSH",
       "period": "REG",
       "url": "https://www.nhl.com/gamecenter/cbj-vs-nsh/2026/12/05/2026020466"
+    },
+    {
+      "date": "2026-12-12",
+      "from": "CBJ",
+      "to": "MTL",
+      "score": "MTL 5 - 2 CBJ",
+      "period": "REG",
+      "url": "https://www.nhl.com/gamecenter/mtl-vs-cbj/2026/12/12/2026020515"
     }
   ],
   "longest": [
@@ -191,7 +199,10 @@
     {
       "team": "CBJ",
       "start": "2026-12-05",
-      "defenses": 2
+      "defenses": 2,
+      "end": "2026-12-12",
+      "lostTo": "MTL",
+      "lostIn": "REG"
     },
     {
       "team": "SJS",
@@ -261,7 +272,7 @@
       "team": "CBJ",
       "defenses": 3,
       "otLosses": 0,
-      "regLosses": 1,
+      "regLosses": 2,
       "score": 3.0
     },
     {
@@ -376,6 +387,12 @@
     },
     {
       "team": "FLA",
+      "chances": 1,
+      "takes": 1,
+      "rate": 1.0
+    },
+    {
+      "team": "MTL",
       "chances": 1,
       "takes": 1,
       "rate": 1.0

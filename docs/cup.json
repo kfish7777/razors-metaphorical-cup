@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-14T17:39+00:00",
+  "updated": "2026-12-15T14:07+00:00",
   "holder": "MTL",
-  "reignDefenses": 0,
+  "reignDefenses": 1,
   "nextChallenge": {
-    "date": "2026-12-14",
-    "startUTC": "2026-12-15T00:30:00Z",
-    "home": "MTL",
-    "away": "EDM",
-    "url": "https://www.nhl.com/gamecenter/edm-vs-mtl/2026/12/14/2026020533"
+    "date": "2026-12-18",
+    "startUTC": "2026-12-19T00:30:00Z",
+    "home": "BUF",
+    "away": "MTL",
+    "url": "https://www.nhl.com/gamecenter/mtl-vs-buf/2026/12/18/2026020559"
   },
   "history": [
     {
@@ -245,12 +245,9 @@
       "lostIn": "SO"
     },
     {
-      "team": "CAR",
-      "start": null,
-      "defenses": 0,
-      "end": "2026-09-29",
-      "lostTo": "FLA",
-      "lostIn": "OT"
+      "team": "MTL",
+      "start": "2026-12-12",
+      "defenses": 1
     }
   ],
   "strongestDefenders": [
@@ -288,6 +285,13 @@
       "otLosses": 1,
       "regLosses": 0,
       "score": 1.5
+    },
+    {
+      "team": "MTL",
+      "defenses": 1,
+      "otLosses": 0,
+      "regLosses": 0,
+      "score": 1.0
     },
     {
       "team": "SJS",
@@ -453,6 +457,12 @@
     },
     {
       "team": "BOS",
+      "chances": 1,
+      "takes": 0,
+      "rate": 0.0
+    },
+    {
+      "team": "EDM",
       "chances": 1,
       "takes": 0,
       "rate": 0.0

@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-19T00:39+00:00",
-  "holder": "MTL",
-  "reignDefenses": 1,
+  "updated": "2026-12-19T06:26+00:00",
+  "holder": "BUF",
+  "reignDefenses": 0,
   "nextChallenge": {
-    "date": "2026-12-18",
-    "startUTC": "2026-12-19T00:30:00Z",
+    "date": "2026-12-20",
+    "startUTC": "2026-12-20T23:00:00Z",
     "home": "BUF",
-    "away": "MTL",
-    "url": "https://www.nhl.com/gamecenter/mtl-vs-buf/2026/12/18/2026020559"
+    "away": "LAK",
+    "url": "https://www.nhl.com/gamecenter/lak-vs-buf/2026/12/20/2026020579"
   },
   "history": [
     {
@@ -169,6 +169,14 @@
       "score": "MTL 5 - 2 CBJ",
       "period": "REG",
       "url": "https://www.nhl.com/gamecenter/mtl-vs-cbj/2026/12/12/2026020515"
+    },
+    {
+      "date": "2026-12-18",
+      "from": "MTL",
+      "to": "BUF",
+      "score": "MTL 3 - 4 BUF",
+      "period": "OT",
+      "url": "https://www.nhl.com/gamecenter/mtl-vs-buf/2026/12/18/2026020559"
     }
   ],
   "longest": [
@@ -247,7 +255,10 @@
     {
       "team": "MTL",
       "start": "2026-12-12",
-      "defenses": 1
+      "defenses": 1,
+      "end": "2026-12-18",
+      "lostTo": "BUF",
+      "lostIn": "OT"
     }
   ],
   "strongestDefenders": [
@@ -289,9 +300,9 @@
     {
       "team": "MTL",
       "defenses": 1,
-      "otLosses": 0,
+      "otLosses": 1,
       "regLosses": 0,
-      "score": 1.0
+      "score": 1.5
     },
     {
       "team": "SJS",
@@ -426,6 +437,12 @@
       "rate": 1.0
     },
     {
+      "team": "BUF",
+      "chances": 3,
+      "takes": 2,
+      "rate": 0.667
+    },
+    {
       "team": "CHI",
       "chances": 3,
       "takes": 2,
@@ -436,12 +453,6 @@
       "chances": 3,
       "takes": 2,
       "rate": 0.667
-    },
-    {
-      "team": "BUF",
-      "chances": 2,
-      "takes": 1,
-      "rate": 0.5
     },
     {
       "team": "CGY",

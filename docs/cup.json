@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-23T02:33+00:00",
+  "updated": "2026-12-23T10:22+00:00",
   "holder": "BUF",
-  "reignDefenses": 1,
+  "reignDefenses": 2,
   "nextChallenge": {
-    "date": "2026-12-22",
-    "startUTC": "2026-12-23T00:00:00Z",
-    "home": "PIT",
-    "away": "BUF",
-    "url": "https://www.nhl.com/gamecenter/buf-vs-pit/2026/12/22/2026020593"
+    "date": "2026-12-26",
+    "startUTC": "2026-12-27T00:00:00Z",
+    "home": "BUF",
+    "away": "NJD",
+    "url": "https://www.nhl.com/gamecenter/njd-vs-buf/2026/12/26/2026020603"
   },
   "history": [
     {
@@ -213,6 +213,11 @@
       "lostIn": "REG"
     },
     {
+      "team": "BUF",
+      "start": "2026-12-18",
+      "defenses": 2
+    },
+    {
       "team": "SJS",
       "start": "2026-10-01",
       "defenses": 1,
@@ -251,14 +256,6 @@
       "end": "2026-11-13",
       "lostTo": "NSH",
       "lostIn": "SO"
-    },
-    {
-      "team": "MTL",
-      "start": "2026-12-12",
-      "defenses": 1,
-      "end": "2026-12-18",
-      "lostTo": "BUF",
-      "lostIn": "OT"
     }
   ],
   "strongestDefenders": [
@@ -291,6 +288,13 @@
       "score": 2.0
     },
     {
+      "team": "BUF",
+      "defenses": 2,
+      "otLosses": 0,
+      "regLosses": 1,
+      "score": 2.0
+    },
+    {
       "team": "VGK",
       "defenses": 1,
       "otLosses": 1,
@@ -303,13 +307,6 @@
       "otLosses": 1,
       "regLosses": 0,
       "score": 1.5
-    },
-    {
-      "team": "BUF",
-      "defenses": 1,
-      "otLosses": 0,
-      "regLosses": 1,
-      "score": 1.0
     },
     {
       "team": "SJS",
@@ -419,12 +416,6 @@
       "rate": 1.0
     },
     {
-      "team": "PIT",
-      "chances": 1,
-      "takes": 1,
-      "rate": 1.0
-    },
-    {
       "team": "VAN",
       "chances": 1,
       "takes": 1,
@@ -456,6 +447,12 @@
     },
     {
       "team": "CGY",
+      "chances": 2,
+      "takes": 1,
+      "rate": 0.5
+    },
+    {
+      "team": "PIT",
       "chances": 2,
       "takes": 1,
       "rate": 0.5

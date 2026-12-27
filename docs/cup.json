@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-26T22:51+00:00",
+  "updated": "2026-12-27T02:40+00:00",
   "holder": "BUF",
-  "reignDefenses": 2,
+  "reignDefenses": 3,
   "nextChallenge": {
-    "date": "2026-12-26",
-    "startUTC": "2026-12-27T00:00:00Z",
+    "date": "2026-12-28",
+    "startUTC": "2026-12-29T00:00:00Z",
     "home": "BUF",
-    "away": "NJD",
-    "url": "https://www.nhl.com/gamecenter/njd-vs-buf/2026/12/26/2026020603"
+    "away": "DET",
+    "url": "https://www.nhl.com/gamecenter/det-vs-buf/2026/12/28/2026020620"
   },
   "history": [
     {
@@ -197,6 +197,11 @@
       "lostIn": "REG"
     },
     {
+      "team": "BUF",
+      "start": "2026-12-18",
+      "defenses": 3
+    },
+    {
       "team": "COL",
       "start": "2026-10-28",
       "defenses": 2,
@@ -211,11 +216,6 @@
       "end": "2026-12-12",
       "lostTo": "MTL",
       "lostIn": "REG"
-    },
-    {
-      "team": "BUF",
-      "start": "2026-12-18",
-      "defenses": 2
     },
     {
       "team": "SJS",
@@ -274,6 +274,13 @@
       "score": 4.5
     },
     {
+      "team": "BUF",
+      "defenses": 3,
+      "otLosses": 0,
+      "regLosses": 1,
+      "score": 3.0
+    },
+    {
       "team": "CBJ",
       "defenses": 3,
       "otLosses": 0,
@@ -282,13 +289,6 @@
     },
     {
       "team": "COL",
-      "defenses": 2,
-      "otLosses": 0,
-      "regLosses": 1,
-      "score": 2.0
-    },
-    {
-      "team": "BUF",
       "defenses": 2,
       "otLosses": 0,
       "regLosses": 1,
@@ -410,12 +410,6 @@
       "rate": 1.0
     },
     {
-      "team": "NJD",
-      "chances": 1,
-      "takes": 1,
-      "rate": 1.0
-    },
-    {
       "team": "VAN",
       "chances": 1,
       "takes": 1,
@@ -447,6 +441,12 @@
     },
     {
       "team": "CGY",
+      "chances": 2,
+      "takes": 1,
+      "rate": 0.5
+    },
+    {
+      "team": "NJD",
       "chances": 2,
       "takes": 1,
       "rate": 0.5

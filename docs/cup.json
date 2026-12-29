@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-28T22:39+00:00",
-  "holder": "BUF",
-  "reignDefenses": 3,
+  "updated": "2026-12-29T04:41+00:00",
+  "holder": "DET",
+  "reignDefenses": 0,
   "nextChallenge": {
-    "date": "2026-12-28",
-    "startUTC": "2026-12-29T00:00:00Z",
-    "home": "BUF",
+    "date": "2026-12-29",
+    "startUTC": "2026-12-30T00:00:00Z",
+    "home": "NYR",
     "away": "DET",
-    "url": "https://www.nhl.com/gamecenter/det-vs-buf/2026/12/28/2026020620"
+    "url": "https://www.nhl.com/gamecenter/det-vs-nyr/2026/12/29/2026020629"
   },
   "history": [
     {
@@ -177,6 +177,14 @@
       "score": "MTL 3 - 4 BUF",
       "period": "OT",
       "url": "https://www.nhl.com/gamecenter/mtl-vs-buf/2026/12/18/2026020559"
+    },
+    {
+      "date": "2026-12-28",
+      "from": "BUF",
+      "to": "DET",
+      "score": "DET 6 - 2 BUF",
+      "period": "REG",
+      "url": "https://www.nhl.com/gamecenter/det-vs-buf/2026/12/28/2026020620"
     }
   ],
   "longest": [
@@ -199,7 +207,10 @@
     {
       "team": "BUF",
       "start": "2026-12-18",
-      "defenses": 3
+      "defenses": 3,
+      "end": "2026-12-28",
+      "lostTo": "DET",
+      "lostIn": "REG"
     },
     {
       "team": "COL",
@@ -274,14 +285,14 @@
       "score": 4.5
     },
     {
-      "team": "BUF",
+      "team": "CBJ",
       "defenses": 3,
       "otLosses": 0,
-      "regLosses": 1,
+      "regLosses": 2,
       "score": 3.0
     },
     {
-      "team": "CBJ",
+      "team": "BUF",
       "defenses": 3,
       "otLosses": 0,
       "regLosses": 2,
@@ -393,6 +404,12 @@
     },
     {
       "team": "COL",
+      "chances": 1,
+      "takes": 1,
+      "rate": 1.0
+    },
+    {
+      "team": "DET",
       "chances": 1,
       "takes": 1,
       "rate": 1.0

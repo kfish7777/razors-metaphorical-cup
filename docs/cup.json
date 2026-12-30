@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-30T01:55+00:00",
-  "holder": "DET",
+  "updated": "2026-12-30T09:30+00:00",
+  "holder": "NYR",
   "reignDefenses": 0,
   "nextChallenge": {
-    "date": "2026-12-29",
-    "startUTC": "2026-12-30T00:00:00Z",
-    "home": "NYR",
-    "away": "DET",
-    "url": "https://www.nhl.com/gamecenter/det-vs-nyr/2026/12/29/2026020629"
+    "date": "2026-12-31",
+    "startUTC": "2027-01-01T02:00:00Z",
+    "home": "DAL",
+    "away": "NYR",
+    "url": "https://www.nhl.com/gamecenter/nyr-vs-dal/2026/12/31/2026020649"
   },
   "history": [
     {
@@ -185,6 +185,14 @@
       "score": "DET 6 - 2 BUF",
       "period": "REG",
       "url": "https://www.nhl.com/gamecenter/det-vs-buf/2026/12/28/2026020620"
+    },
+    {
+      "date": "2026-12-29",
+      "from": "DET",
+      "to": "NYR",
+      "score": "DET 4 - 5 NYR",
+      "period": "REG",
+      "url": "https://www.nhl.com/gamecenter/det-vs-nyr/2026/12/29/2026020629"
     }
   ],
   "longest": [
@@ -376,6 +384,13 @@
       "score": 0.0
     },
     {
+      "team": "DET",
+      "defenses": 0,
+      "otLosses": 0,
+      "regLosses": 1,
+      "score": 0.0
+    },
+    {
       "team": "NSH",
       "defenses": 0,
       "otLosses": 0,
@@ -469,6 +484,12 @@
       "rate": 0.5
     },
     {
+      "team": "NYR",
+      "chances": 2,
+      "takes": 1,
+      "rate": 0.5
+    },
+    {
       "team": "PIT",
       "chances": 2,
       "takes": 1,
@@ -500,12 +521,6 @@
     },
     {
       "team": "NYI",
-      "chances": 1,
-      "takes": 0,
-      "rate": 0.0
-    },
-    {
-      "team": "NYR",
       "chances": 1,
       "takes": 0,
       "rate": 0.0
